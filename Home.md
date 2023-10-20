@@ -2,10 +2,15 @@ En esta wiki se encuentra disponible los documentos de cada una de las entregas.
 
 # Entrega 1 - Modelo tradicional
 
+## Documentación
 [Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13058850/Proyecto.1.entrega.1.-.Arquitectura.conclusiones.y.consideraciones.pdf)
 
 [Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13058852/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 
+[Documentación Endpoints POSTMAN](https://documenter.getpostman.com/view/574469/2s9YR85Z9H)
+
+## Sustentación
+[Video](https://youtu.be/x05GwqI8KGo)
+
 [Presentación Entrega 1.pptx](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13058853/Presentacion.Entrega.1.pptx)
 
-[Documentación Endpoints POSTMAN](https://documenter.getpostman.com/view/574469/2s9YR85Z9H)
