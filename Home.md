@@ -2,6 +2,9 @@ En esta wiki se encuentra disponible los documentos de cada una de las entregas.
 
 # - Entrega 2 - Migración modelo tradicional a GCP (Sin escalabilidad)
 
+[Proyecto 1 entrega 2 - Arquitectura, conclusiones y consideraciones.pdf.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13193849/Proyecto.1.entrega.2.-.Arquitectura.conclusiones.y.consideraciones.pdf.pdf)
+
+
 
 
 # - Entrega 1 - Modelo tradicional
