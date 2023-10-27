@@ -14,3 +14,5 @@ En esta wiki se encuentra disponible los documentos de cada una de las entregas.
 
 [Presentación Entrega 1.pptx](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13058853/Presentacion.Entrega.1.pptx)
 
+# Entrega 2 - Migración modelo tradicional a GCP (Sin escalabilidad)
+
