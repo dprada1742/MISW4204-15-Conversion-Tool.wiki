@@ -11,7 +11,7 @@ En esta wiki se encuentra disponible los documentos de cada una de las entregas.
 
 ## Sustentación
 [Presentación Entrega 2.pptx](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13196623/Presentacion.Entrega.2.pptx)
-
+[Video](https://youtu.be/Ra1lOwmjBPc)
 
 
 # - Entrega 1 - Modelo tradicional
