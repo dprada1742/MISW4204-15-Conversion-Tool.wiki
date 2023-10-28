@@ -4,6 +4,7 @@ En esta wiki se encuentra disponible los documentos de cada una de las entregas.
 
 ## Documentación
 [Proyecto.1.entrega.2.-.Arquitectura.conclusiones.y.consideraciones.pdf.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13196621/Proyecto.1.entrega.2.-.Arquitectura.conclusiones.y.consideraciones.pdf.pdf)
+
 [Análisis de capacidad.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13196622/Analisis.de.capacidad.pdf)
 
 [Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13196624/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
