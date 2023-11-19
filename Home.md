@@ -1,4 +1,16 @@
 En esta wiki se encuentra disponible los documentos de cada una de las entregas.
+
+# - Entrega 4 - GCP - Escalabilidad del worker
+
+**Documentación**
+
+[Escenario y Pruebas de Estrés API REST y Batch.docx](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13403622/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.docx)
+
+[Documentación de arquitectura.docx](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13403623/Documentacion.de.arquitectura.docx)
+
+**Sustentación**
+
+
 # - Entrega 3 - GCP - Escalabilidad en el servidor web
 
 **Documentación**
