@@ -4,9 +4,9 @@ En esta wiki se encuentra disponible los documentos de cada una de las entregas.
 
 **Documentación**
 
-[Escenario y Pruebas de Estrés API REST y Batch.docx](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13403622/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.docx)
+[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13403646/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 
-[Documentación de arquitectura.docx](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13403623/Documentacion.de.arquitectura.docx)
+[Documentación de arquitectura.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13403647/Documentacion.de.arquitectura.pdf)
 
 **Sustentación**
 
