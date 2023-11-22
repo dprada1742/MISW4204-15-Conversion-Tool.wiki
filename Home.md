@@ -9,7 +9,7 @@ En esta wiki se encuentra disponible los documentos de cada una de las entregas.
 [Documentación de arquitectura.pdf](https://github.com/dprada1742/MISW4204-15-Conversion-Tool/files/13403647/Documentacion.de.arquitectura.pdf)
 
 **Sustentación**
-
+https://www.youtube.com/watch?v=rIvjJ64IClg&ab_channel=DavidS%C3%A1nchez
 
 # - Entrega 3 - GCP - Escalabilidad en el servidor web
 
