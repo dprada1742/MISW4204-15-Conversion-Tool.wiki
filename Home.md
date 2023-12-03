@@ -10,6 +10,7 @@ En esta wiki se encuentra disponible los documentos de cada una de las entregas.
 
 
 **Sustentación**
+[Video](https://youtu.be/HRarLZGvGyk)
 
 
 # - Entrega 4 - GCP - Escalabilidad del worker
